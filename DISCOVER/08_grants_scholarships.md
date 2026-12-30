@@ -27,12 +27,13 @@ Registration vs. Travel &amp; Lodging
     - [Galaxy](https://galaxyproject.org) deals with this by having a separate entity (the Galaxy Community Fund) offer sponsorships.
     
 - Payment
-  - Supported participants are often required to cover various expenses up front, with the expectation of reimbursement from the sponsor. However, this can be difficult for many participants who may not have the financial resources to do so.
-    - To mitigate this issue, sponsors should cover as many expenses as possible directly, including flights, hotels (and deposits), and other major costs.
-    - For expenses that cannot be paid directly, sponsors can utilize systems like Ramp, which allow for the creation of virtual credit cards. These cards can be assigned to supported participants, ensuring that expenses are charged directly to the sponsor, eliminating the need for participants to pay out of pocket.
-  - Typically, recipients either submit receipts for reimbursement, have direct expenses paid for by the organizing committee, or are granted a lump sum up-front.
-  - We encourage conferences to pay for things directly rather than making attendees pay and wait to be reimbursed, or at least offer this as an option for people who want to use it. 
-    - Waiting for reimbursement can be a financial burden on scholarship recipients.
+  - Avoid requiring supported participants to pay expenses up front and wait for reimbursement, as this can prevent people from attending.
+  - Pay for flights, accommodation, and registration directly whenever possible.
+  - Confirm with hotels before arrival that the sponsor can cover required deposits so participants do not have to use their personal funds or credit cards for these charges.
+  - For expenses that cannot be paid directly, consider the following alternatives:
+    - Provide advance payments before participants need to make bookings or purchases.
+    - Offer sponsor-funded virtual credit cards through services such as [Ramp](https://ramp.com/).
+  - Explain which expenses are covered, how payments will be made, and when funds will be available before participants commit to attending.
 
 **Where to seek funding**
 
